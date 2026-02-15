@@ -1,0 +1,8 @@
+com\cvgenerator\config\CorsConfig.class
+com\cvgenerator\model\CvData.class
+com\cvgenerator\model\Experience.class
+com\cvgenerator\model\Formation.class
+com\cvgenerator\service\CvService.class
+com\cvgenerator\controller\CvController.class
+com\cvgenerator\config\CorsConfig$1.class
+com\cvgenerator\CvGeneratorApplication.class
